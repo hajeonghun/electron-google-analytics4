@@ -1,5 +1,7 @@
 {
   "compilerOptions": {
+    "moduleResolution": "nodenext",
+    "module": "NodeNext",
     "target": "ESNext",
     "lib": ["esnext"],
     "declaration": true,
